@@ -3,6 +3,18 @@
   "framework": "vite",
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
+  "redirects": [
+    {
+      "source": "/cms",
+      "destination": "/admin/",
+      "permanent": false
+    },
+    {
+      "source": "/backoffice",
+      "destination": "/admin/",
+      "permanent": false
+    }
+  ],
   "headers": [
     {
       "source": "/documents/(.*\\.pdf)",

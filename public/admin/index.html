@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="pt-PT">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Backoffice · Pages CMS — Clara Martins</title>
+    <meta name="robots" content="noindex, nofollow" />
+    <style>
+      :root {
+        --canvas: #fdf6f8;
+        --ink: #2a111a;
+        --ink-muted: #583846;
+        --rose: #a82853;
+        --rose-dark: #871c40;
+        --gold: #e9b647;
+        --hairline: #ebd4dc;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        min-height: 100vh;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        background: var(--canvas);
+        color: var(--ink);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 24px;
+      }
+      .card {
+        width: 100%;
+        max-width: 560px;
+        background: #ffffff;
+        border: 1px solid var(--hairline);
+        border-top: 3px solid var(--gold);
+        border-radius: 18px;
+        padding: 32px;
+        box-shadow: 0 10px 30px rgba(42, 17, 26, 0.06);
+      }
+      .kicker {
+        font-size: 12px;
+        font-weight: 700;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: #8a620c;
+        margin: 0 0 8px;
+      }
+      h1 {
+        font-family: Georgia, "Times New Roman", serif;
+        font-size: 28px;
+        line-height: 1.2;
+        margin: 0 0 12px;
+        color: var(--ink);
+      }
+      p {
+        margin: 0 0 16px;
+        font-size: 15px;
+        line-height: 1.6;
+        color: var(--ink-muted);
+      }
+      .actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin: 22px 0 26px;
+      }
+      .btn-primary {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        padding: 12px 20px;
+        border-radius: 12px;
+        background: var(--rose);
+        color: #ffffff;
+        font-weight: 600;
+        font-size: 14px;
+        text-decoration: none;
+        transition: background 0.15s ease;
+      }
+      .btn-primary:hover {
+        background: var(--rose-dark);
+      }
+      .btn-secondary {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        padding: 12px 18px;
+        border-radius: 12px;
+        border: 1px solid var(--hairline);
+        background: #ffffff;
+        color: var(--ink);
+        font-weight: 600;
+        font-size: 14px;
+        text-decoration: none;
+      }
+      .btn-secondary:hover {
+        border-color: var(--gold);
+      }
+      .checklist {
+        background: #fdf6f8;
+        border: 1px solid var(--hairline);
+        border-radius: 12px;
+        padding: 18px 20px;
+      }
+      .checklist h2 {
+        font-size: 14px;
+        margin: 0 0 10px;
+        color: var(--ink);
+      }
+      .checklist ol {
+        margin: 0;
+        padding-left: 18px;
+        font-size: 13.5px;
+        line-height: 1.6;
+        color: var(--ink-muted);
+      }
+      .checklist li + li {
+        margin-top: 6px;
+      }
+      a.inline {
+        color: var(--rose);
+        font-weight: 600;
+      }
+      code {
+        background: #f8e8ee;
+        padding: 1px 6px;
+        border-radius: 5px;
+        font-size: 12.5px;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="card">
+      <p class="kicker">Gestão de Conteúdos</p>
+      <h1>Backoffice · Pages CMS</h1>
+      <p>
+        Este site é totalmente estático e a edição dos textos, formações, experiências e imagens é feita diretamente através do painel oficial do Pages CMS ligado ao seu repositório GitHub.
+      </p>
+
+      <div class="actions">
+        <a class="btn-primary" href="https://app.pagescms.org" target="_blank" rel="noopener noreferrer">
+          Abrir Pages CMS (app.pagescms.org)
+        </a>
+        <a class="btn-secondary" href="/">Voltar ao portefólio</a>
+      </div>
+
+      <section class="checklist" aria-label="Verificação de acesso ao backoffice">
+        <h2>Se não conseguir aceder ao repositório no Pages CMS:</h2>
+        <ol>
+          <li>
+            No GitHub, aceda a
+            <a class="inline" href="https://github.com/settings/installations" target="_blank" rel="noopener noreferrer">
+              Settings → Applications → Installed GitHub Apps
+            </a>
+            e confirme que a app <strong>Pages CMS</strong> tem permissão de acesso a este repositório.
+          </li>
+          <li>
+            Confirme que o ficheiro <code>.pages.yml</code> está na raiz do branch principal no GitHub (por exemplo <code>main</code>).
+          </li>
+          <li>
+            Dentro do Pages CMS, selecione o repositório e, se vir cache antiga, use a secção <strong>Cache → Clear</strong> ou aguarde alguns segundos após o último push.
+          </li>
+        </ol>
+      </section>
+    </main>
+  </body>
+</html>

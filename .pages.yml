@@ -13,6 +13,7 @@ media:
       - document
 
 settings:
+  cache: true
   content:
     merge: true
 
@@ -105,7 +106,7 @@ content:
         label: Telemóvel formatado (ex. +351 ...)
         type: string
       - name: phoneHref
-        label: Link tel:
+        label: "Link tel:"
         type: string
       - name: email
         label: Email
@@ -459,6 +460,6 @@ content:
           - name: gallery
             label: Galeria de fotografias
             type: image
-            list: true
             options:
               media: images
+              multiple: true
