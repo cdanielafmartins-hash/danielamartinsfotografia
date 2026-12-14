@@ -228,7 +228,9 @@ export async function generateWebsiteCvPdf(): Promise<void> {
   doc.setTextColor(...PALETTE.gold);
   doc.text(
     sanitizePdfText(
-      `${profileData.headlineRole}  ·  Fotografia de Reportagem  ·  ${profileData.shortLocation || 'Santo Tirso'}`
+      [profileData.headlineRole, profileData.subRole, profileData.shortLocation || profileData.location]
+        .filter(Boolean)
+        .join('  ·  ')
     ),
     margin,
     13
@@ -237,9 +239,11 @@ export async function generateWebsiteCvPdf(): Promise<void> {
   doc.setFont('times', 'bold');
   doc.setFontSize(22);
   doc.setTextColor(...PALETTE.white);
-  const nameParts = profileData.fullName.split(' ');
-  const firstLineName = nameParts.slice(0, 2).join(' ');
-  const secondLineName = nameParts.slice(2).join(' ');
+  const nameParts = (profileData.fullName || '').trim().split(/\s+/).filter(Boolean);
+  const splitIndex =
+    nameParts.length >= 4 ? 2 : nameParts.length >= 2 ? Math.ceil(nameParts.length / 2) : 1;
+  const firstLineName = nameParts.slice(0, splitIndex).join(' ');
+  const secondLineName = nameParts.slice(splitIndex).join(' ');
   doc.text(sanitizePdfText(firstLineName), margin, 22);
 
   if (secondLineName) {

@@ -6,6 +6,12 @@ import { profileData } from '../data/cvData';
 export function HeroSection() {
   const [imgError, setImgError] = useState(false);
 
+  const nameParts = (profileData.fullName || '').trim().split(/\s+/).filter(Boolean);
+  const splitIndex =
+    nameParts.length >= 4 ? 2 : nameParts.length >= 2 ? Math.ceil(nameParts.length / 2) : 1;
+  const firstNameLine = nameParts.slice(0, splitIndex).join(' ');
+  const lastNameLine = nameParts.slice(splitIndex).join(' ');
+
   return (
     <section id="topo" className="relative overflow-hidden pt-10 pb-16 sm:pt-14 sm:pb-20">
       <div className="max-w-6xl mx-auto px-5 sm:px-8">
@@ -22,24 +28,37 @@ export function HeroSection() {
               {/* Quiet unboxed kicker */}
               <div className="flex flex-wrap items-center gap-2.5 text-xs font-medium tracking-wide text-[#8A620C] mb-6">
                 <span>{profileData.headlineRole}</span>
-                <span aria-hidden="true" className="text-[#e9b647]">
-                  ·
-                </span>
-                <span>Fotografia de Reportagem</span>
-                <span aria-hidden="true" className="text-[#e9b647]">
-                  ·
-                </span>
-                <span>{profileData.location}</span>
+                {profileData.subRole && (
+                  <>
+                    <span aria-hidden="true" className="text-[#e9b647]">
+                      ·
+                    </span>
+                    <span>{profileData.subRole}</span>
+                  </>
+                )}
+                {profileData.location && (
+                  <>
+                    <span aria-hidden="true" className="text-[#e9b647]">
+                      ·
+                    </span>
+                    <span>{profileData.location}</span>
+                  </>
+                )}
               </div>
 
               <h1
                 className="font-display text-5xl sm:text-6xl lg:text-[4.25rem] font-semibold leading-[1.03] tracking-tight text-[#2A111A] mb-6"
                 style={{ textWrap: 'balance' }}
               >
-                Clara Daniela{' '}
-                <span className="block italic font-medium text-[#A82853]">
-                  Ferreira Martins
-                </span>
+                {firstNameLine}
+                {lastNameLine && (
+                  <>
+                    {' '}
+                    <span className="block italic font-medium text-[#A82853]">
+                      {lastNameLine}
+                    </span>
+                  </>
+                )}
               </h1>
 
               <div className="w-24 h-px gold-hairline-gradient mb-6" aria-hidden="true" />
