@@ -1,0 +1,54 @@
+{
+  "fullName": "Clara Daniela Ferreira Martins",
+  "shortName": "Clara Martins",
+  "headlineRole": "Fotografia & Imagem",
+  "subRole": "Fotógrafa de Reportagem · Edição & Curadoria Visual",
+  "photoUrl": "/assets/clara-martins.jpg",
+  "photoAlt": "Retrato de Clara Daniela Ferreira Martins em estúdio",
+  "photoCaptionTitle": "Fotografia de Reportagem",
+  "photoCaptionSubtitle": "Batizados · Comunhões · Casamentos · Edição Adobe Lightroom",
+  "location": "Rebordões, Santo Tirso",
+  "shortLocation": "Santo Tirso",
+  "availabilityRegion": "Guimarães e região Norte",
+  "availabilitySchedule": "Tempo inteiro · Disponível para deslocações",
+  "phone": "919 919 005",
+  "phoneFormatted": "+351 919 919 005",
+  "phoneHref": "tel:+351919919005",
+  "email": "c.danielaf.martins@gmail.com",
+  "cvPdfUrl": "/documents/cv-clara-martins-fotografia.pdf",
+  "timelinePdfUrl": "/documents/cronograma-vertical-clara-martins.pdf",
+  "birthDate": "20 de abril de 1989",
+  "drivingLicense": "Carta de condução",
+  "leadStatement": "Fotógrafa de reportagem dedicada a captar momentos reais e emoções, combinando edição em Adobe Lightroom e formação contínua em comunicação visual com mais de dez anos de rigor e autonomia.",
+  "aboutTitle": "Sensibilidade visual aliada ao rigor de uma década",
+  "aboutParagraphs": [
+    "Fotógrafa com 2 anos de experiência freelancer em fotografia de reportagem — batizados, comunhões e casamentos — e domínio de edição em Adobe Lightroom. Formação em fotografia pelo Estúdio 151 e sensibilidade visual desenvolvida através de prática consistente em contextos reais.",
+    "Complementarmente, mais de dez anos em ambientes de elevada exigência (farmácia comunitária, hospitalar e assistência de direcção) dotaram-me de rigor, autonomia, organização de arquivo e cumprimento de prazos — competências directamente aplicáveis ao fotojornalismo e à gestão de projetos visuais. Possuo carta de condução e disponibilidade total para deslocações."
+  ],
+  "creativeInterests": [
+    "Fotografia de viagem e reportagem",
+    "Captação de momentos e emoções",
+    "Eventos e cultura",
+    "Gastronomia portuguesa"
+  ],
+  "heroHighlights": [
+    {
+      "value": "2 Anos",
+      "label": "Fotografia de reportagem freelancer (batizados, comunhões e casamentos)"
+    },
+    {
+      "value": "2022 – 2026",
+      "label": "Formação em Fotografia, Edição, Multimédia e Novas Tecnologias / IA"
+    },
+    {
+      "value": "CESPU · EMAC · UMinho",
+      "label": "Formação universitária em Farmácia, Naturopatia, Aromaterapia Integrativa e Alto Rendimento"
+    },
+    {
+      "value": "+10 Anos",
+      "label": "Rigor, organização de arquivo documental e cumprimento de prazos"
+    }
+  ],
+  "contactTitle": "Disponível para novos projetos e reportagens",
+  "contactDescription": "Para orçamentos de fotografia de reportagem, colaborações audiovisuais ou oportunidades profissionais em Guimarães e região Norte, entre em contacto direto."
+}

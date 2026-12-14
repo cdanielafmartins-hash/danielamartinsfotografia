@@ -1,0 +1,699 @@
+{
+  "sectionTitle": "Fotografia, Ecossistema Digital e Formação Universitária",
+  "sectionDescription": "Percurso formativo atualizado com o Passaporte Qualifica (SNQ / OFP), com destaque para a fotografia, edição visual, multimédia e novas tecnologias digitais (IA), aliado à formação universitária e executiva.",
+  "universityFormations": [
+    {
+      "id": "cespu-farmacia",
+      "title": "Licenciatura em Ciências Farmacêuticas / Farmácia",
+      "institution": "CESPU",
+      "location": "Vila Nova de Famalicão",
+      "period": "2007 – 2011",
+      "categoryLabel": "Formação Universitária",
+      "summary": "Base científica sólida em farmacologia, rigor laboratorial, análise crítica e cumprimento de protocolos."
+    },
+    {
+      "id": "emac-naturopatia",
+      "title": "Naturopatia",
+      "institution": "EMAC – Saúde Integral",
+      "location": "Porto",
+      "period": "2014 – 2016",
+      "categoryLabel": "Formação Superior & Saúde Integrativa",
+      "summary": "Abordagem integrativa ao bem-estar humano, escuta ativa e suplementação natural."
+    },
+    {
+      "id": "emac-aromaterapia",
+      "title": "Aromaterapia Clínica Integrativa",
+      "institution": "EMAC – Saúde Integral",
+      "location": "Porto",
+      "period": "Fev – Dez 2019 · Fev 2022",
+      "categoryLabel": "Especialização Integrativa",
+      "summary": "Percurso completo de aromaterapia clínica e diagnóstico emocional em 5 módulos certificados.",
+      "subModules": [
+        {
+          "title": "Aromaterapia Biológica Nível II",
+          "duration": "60:00",
+          "date": "13/12/2019",
+          "objective": "Conhecer os vários métodos de Diagnóstico Emocional e usar os óleos essenciais mais indicados para o tratamento das diferentes patologias."
+        },
+        {
+          "title": "Aromaterapia nas Patologias do Sistema Osteomuscular",
+          "duration": "16:00",
+          "date": "14/07/2019",
+          "objective": "Conhecer os óleos essenciais com ação no sistema osteomuscular."
+        },
+        {
+          "title": "Aromaterapia nas Patologias do Sistema Reprodutor e Urinário",
+          "duration": "16:00",
+          "date": "14/04/2019",
+          "objective": "Conhecer os óleos essenciais com ação no sistema reprodutor e urinário e técnicas de utilização na prática clínica."
+        },
+        {
+          "title": "Aromaterapia nas Patologias do Sistema Nervoso",
+          "duration": "16:00",
+          "date": "10/02/2019",
+          "objective": "Aplicar conhecimentos e técnicas de aromaterapia clínica na abordagem às patologias do sistema nervoso."
+        },
+        {
+          "title": "Técnicas de Diagnóstico segundo a lei dos 5 Movimentos aplicadas à Aromaterapia Clínica",
+          "duration": "10:00",
+          "date": "07/02/2022",
+          "objective": "Formular um diagnóstico estabelecendo um raciocínio simples e eficaz na elaboração de um protocolo de tratamento."
+        }
+      ]
+    },
+    {
+      "id": "uminho-cursos",
+      "title": "Cursos de Alto Rendimento — Universidade do Minho",
+      "institution": "Universidade do Minho",
+      "location": "Braga",
+      "period": "Fev – Dez 2025",
+      "categoryLabel": "Formação Universitária Executiva",
+      "summary": "Três cursos executivos orientados para comunicação humana, negociação, gestão emocional e liderança.",
+      "courses": [
+        {
+          "title": "Comunicação, Conflitos e Negociação p/ Alto Rendimento",
+          "period": "Fev – Mai 2025"
+        },
+        {
+          "title": "Gestão de Stress para o Alto Rendimento",
+          "period": "Set – Dez 2025"
+        },
+        {
+          "title": "Liderar para o Alto Rendimento",
+          "period": "Set – Dez 2025"
+        }
+      ]
+    }
+  ],
+  "certifications": [
+    {
+      "id": "estudio-151",
+      "title": "Fotografia — Curso Básico",
+      "entity": "Estúdio 151 · Santo Tirso",
+      "duration": "Curso Completo",
+      "date": "2022",
+      "category": "fotografia-digital",
+      "categoryLabel": "Fotografia, Multimédia & Digital",
+      "featured": true,
+      "objective": "Fundamentos de composição, exposição e enquadramento fotográfico; Técnicas de captação em diferentes condições de luz e ambientes."
+    },
+    {
+      "id": "ufcd-uc02616",
+      "code": "UC02616",
+      "title": "Efetuar edição fotográfica",
+      "entity": "Passaporte Qualifica · SNQ (UFCD)",
+      "duration": "25h",
+      "credits": "2.25 pontos de crédito",
+      "date": "03/11/2026",
+      "category": "fotografia-digital",
+      "categoryLabel": "Fotografia, Multimédia & Digital",
+      "featured": true
+    },
+    {
+      "id": "ufcd-uc02296",
+      "code": "UC02296",
+      "title": "Conceber portfólios fotográficos para projetos de comunicação gráfica",
+      "entity": "Passaporte Qualifica · SNQ (UFCD)",
+      "duration": "25h",
+      "credits": "2.25 pontos de crédito",
+      "date": "29/09/2026",
+      "category": "fotografia-digital",
+      "categoryLabel": "Fotografia, Multimédia & Digital",
+      "featured": true
+    },
+    {
+      "id": "ufcd-uc02210",
+      "code": "UC02210",
+      "title": "Criar e desenvolver conteúdos, animações e aplicações multimédia para dispositivos móveis",
+      "entity": "Passaporte Qualifica · SNQ (UFCD)",
+      "duration": "25h",
+      "credits": "2.25 pontos de crédito",
+      "date": "12/06/2026",
+      "category": "fotografia-digital",
+      "categoryLabel": "Fotografia, Multimédia & Digital",
+      "featured": true
+    },
+    {
+      "id": "ufcd-uc02198",
+      "code": "UC02198",
+      "title": "Planear a apresentação promocional de um projeto audiovisual",
+      "entity": "Passaporte Qualifica · SNQ (UFCD)",
+      "duration": "25h",
+      "credits": "2.25 pontos de crédito",
+      "date": "12/05/2026",
+      "category": "fotografia-digital",
+      "categoryLabel": "Fotografia, Multimédia & Digital",
+      "featured": true
+    },
+    {
+      "id": "ofp-photoshop",
+      "title": "Adobe Photoshop",
+      "entity": "Passaporte Qualifica · Formação Profissional (OFP)",
+      "duration": "50:00",
+      "date": "21/11/2024",
+      "category": "fotografia-digital",
+      "categoryLabel": "Fotografia, Multimédia & Digital",
+      "featured": true,
+      "objective": "Utilizar as ferramentas principais do Adobe Photoshop para tratamento e composição de imagem."
+    },
+    {
+      "id": "ofp-mercados",
+      "title": "Mercados e Mostras Urbanos - Formação + Próxima",
+      "entity": "Passaporte Qualifica · Formação Profissional (OFP)",
+      "duration": "24:00",
+      "date": "27/06/2024",
+      "category": "fotografia-digital",
+      "categoryLabel": "Fotografia, Multimédia & Digital",
+      "featured": false,
+      "objective": "Valorizar a atividade comercial através de comunicação de imagem, marketing digital, embalagem e sustentabilidade, técnicas de vendas ativas e noções de inglês e francês."
+    },
+    {
+      "id": "ufcd-10785",
+      "code": "10785",
+      "title": "Publicidade nas redes sociais",
+      "entity": "Passaporte Qualifica · SNQ (UFCD)",
+      "duration": "25h",
+      "credits": "2.25 pontos de crédito",
+      "date": "31/07/2023",
+      "category": "fotografia-digital",
+      "categoryLabel": "Fotografia, Multimédia & Digital",
+      "featured": false
+    },
+    {
+      "id": "ufcd-9216",
+      "code": "9216",
+      "title": "Meios de comunicação digital",
+      "entity": "Passaporte Qualifica · SNQ (UFCD)",
+      "duration": "25h",
+      "credits": "2.25 pontos de crédito",
+      "date": "30/03/2021",
+      "category": "fotografia-digital",
+      "categoryLabel": "Fotografia, Multimédia & Digital",
+      "featured": false
+    },
+    {
+      "id": "ufcd-uc00295",
+      "code": "UC00295",
+      "title": "Interagir em inglês no setor dos serviços às empresas",
+      "entity": "Passaporte Qualifica · SNQ (UFCD)",
+      "duration": "50h",
+      "credits": "4.5 pontos de crédito",
+      "date": "29/10/2026",
+      "category": "comunicacao-lideranca",
+      "categoryLabel": "Comunicação, Liderança & Línguas",
+      "featured": false
+    },
+    {
+      "id": "ufcd-0350",
+      "code": "0350",
+      "title": "Comunicação interpessoal - comunicação assertiva",
+      "entity": "Passaporte Qualifica · SNQ (UFCD)",
+      "duration": "50h",
+      "credits": "4.5 pontos de crédito",
+      "date": "22/07/2026",
+      "category": "comunicacao-lideranca",
+      "categoryLabel": "Comunicação, Liderança & Línguas",
+      "featured": false
+    },
+    {
+      "id": "ofp-ingles-a2",
+      "title": "Inglês A2",
+      "entity": "Passaporte Qualifica · Formação Profissional (OFP)",
+      "duration": "90:00",
+      "date": "27/06/2025",
+      "category": "comunicacao-lideranca",
+      "categoryLabel": "Comunicação, Liderança & Línguas",
+      "featured": false,
+      "objective": "Desenvolvimento das competências comunicativas em língua inglesa definidas no nível A2."
+    },
+    {
+      "id": "ufcd-10319",
+      "code": "10319",
+      "title": "Liderança e coaching",
+      "entity": "Passaporte Qualifica · SNQ / CFPIC (UFCD)",
+      "duration": "25h",
+      "credits": "2.25 pontos de crédito",
+      "date": "09/10/2023",
+      "category": "comunicacao-lideranca",
+      "categoryLabel": "Comunicação, Liderança & Línguas",
+      "featured": false
+    },
+    {
+      "id": "ufcd-5436",
+      "code": "5436",
+      "title": "Liderança e motivação de equipas",
+      "entity": "Passaporte Qualifica · SNQ (UFCD)",
+      "duration": "50h",
+      "credits": "4.5 pontos de crédito",
+      "date": "27/07/2023",
+      "category": "comunicacao-lideranca",
+      "categoryLabel": "Comunicação, Liderança & Línguas",
+      "featured": false
+    },
+    {
+      "id": "ufcd-9208",
+      "code": "9208",
+      "title": "Inteligência emocional",
+      "entity": "Passaporte Qualifica · SNQ / CFPIC (UFCD)",
+      "duration": "25h",
+      "credits": "2.25 pontos de crédito",
+      "date": "18/05/2023",
+      "category": "comunicacao-lideranca",
+      "categoryLabel": "Comunicação, Liderança & Línguas",
+      "featured": false
+    },
+    {
+      "id": "school-house-ccp",
+      "title": "Formação Pedagógica Inicial de Formadores",
+      "entity": "School House · Vila Nova de Famalicão",
+      "duration": "Certificação Pedagógica",
+      "date": "Out – Dez 2024",
+      "category": "pedagogia-produtividade",
+      "categoryLabel": "Pedagogia, Produtividade & Saúde",
+      "featured": false
+    },
+    {
+      "id": "ofp-massagens",
+      "title": "Técnicas de Tratamentos Corporais e Massagens",
+      "entity": "Passaporte Qualifica · Formação Profissional (OFP)",
+      "duration": "25:00",
+      "date": "17/02/2022",
+      "category": "pedagogia-produtividade",
+      "categoryLabel": "Pedagogia, Produtividade & Saúde",
+      "featured": false,
+      "objective": "Desenvolver e qualificar competências através de técnicas de massagens e tratamentos associados."
+    },
+    {
+      "id": "ufcd-0755",
+      "code": "0755",
+      "title": "Processador de texto - funcionalidades avançadas",
+      "entity": "Passaporte Qualifica · SNQ (UFCD)",
+      "duration": "25h",
+      "credits": "2.25 pontos de crédito",
+      "date": "17/05/2021",
+      "category": "pedagogia-produtividade",
+      "categoryLabel": "Pedagogia, Produtividade & Saúde",
+      "featured": false
+    },
+    {
+      "id": "ufcd-0754",
+      "code": "0754",
+      "title": "Processador de texto",
+      "entity": "Passaporte Qualifica · SNQ (UFCD)",
+      "duration": "50h",
+      "credits": "4.5 pontos de crédito",
+      "date": "25/04/2021",
+      "category": "pedagogia-produtividade",
+      "categoryLabel": "Pedagogia, Produtividade & Saúde",
+      "featured": false
+    },
+    {
+      "id": "fit-tc",
+      "title": "FIT - Técnico-Científica",
+      "entity": "Passaporte Qualifica · ANF (OFP)",
+      "duration": "36:00",
+      "date": "10/12/2020",
+      "category": "pedagogia-produtividade",
+      "categoryLabel": "Pedagogia, Produtividade & Saúde",
+      "featured": false,
+      "objective": "Transferência de conteúdos técnico-científicos."
+    },
+    {
+      "id": "fit-tec",
+      "title": "FIT - Tecnológica",
+      "entity": "Passaporte Qualifica · ANF (OFP)",
+      "duration": "20:00",
+      "date": "18/11/2020",
+      "category": "pedagogia-produtividade",
+      "categoryLabel": "Pedagogia, Produtividade & Saúde",
+      "featured": false,
+      "objective": "Tecnologias e ferramentas informáticas de utilização em contexto de farmácia."
+    },
+    {
+      "id": "ufcd-0757",
+      "code": "0757",
+      "title": "Folha de cálculo - funcionalidades avançadas",
+      "entity": "Passaporte Qualifica · SNQ (UFCD)",
+      "duration": "25h",
+      "credits": "2.25 pontos de crédito",
+      "date": "12/10/2020",
+      "category": "pedagogia-produtividade",
+      "categoryLabel": "Pedagogia, Produtividade & Saúde",
+      "featured": false
+    }
+  ],
+  "timeline": [
+    {
+      "id": "tl-uc02616",
+      "date": "03/11/2026",
+      "sortYear": 2026,
+      "title": "Efetuar edição fotográfica",
+      "subtitle": "UFCD UC02616 · SNQ",
+      "meta": "25h · 2.25 pontos de crédito",
+      "category": "fotografia-digital",
+      "categoryLabel": "Fotografia & Digital"
+    },
+    {
+      "id": "tl-uc00295",
+      "date": "29/10/2026",
+      "sortYear": 2026,
+      "title": "Interagir em inglês no setor dos serviços às empresas",
+      "subtitle": "UFCD UC00295 · SNQ",
+      "meta": "50h · 4.5 pontos de crédito",
+      "category": "continua",
+      "categoryLabel": "Formação Contínua"
+    },
+    {
+      "id": "tl-uc02296",
+      "date": "29/09/2026",
+      "sortYear": 2026,
+      "title": "Conceber portfólios fotográficos para projetos de comunicação gráfica",
+      "subtitle": "UFCD UC02296 · SNQ",
+      "meta": "25h · 2.25 pontos de crédito",
+      "category": "fotografia-digital",
+      "categoryLabel": "Fotografia & Digital"
+    },
+    {
+      "id": "tl-0350",
+      "date": "22/07/2026",
+      "sortYear": 2026,
+      "title": "Comunicação interpessoal - comunicação assertiva",
+      "subtitle": "UFCD 0350 · SNQ",
+      "meta": "50h · 4.5 pontos de crédito",
+      "category": "continua",
+      "categoryLabel": "Formação Contínua"
+    },
+    {
+      "id": "tl-uc02210",
+      "date": "12/06/2026",
+      "sortYear": 2026,
+      "title": "Criar e desenvolver conteúdos, animações e aplicações multimédia para dispositivos móveis",
+      "subtitle": "UFCD UC02210 · SNQ",
+      "meta": "25h · 2.25 pontos de crédito",
+      "category": "fotografia-digital",
+      "categoryLabel": "Fotografia & Digital"
+    },
+    {
+      "id": "tl-uc02198",
+      "date": "12/05/2026",
+      "sortYear": 2026,
+      "title": "Planear a apresentação promocional de um projeto audiovisual",
+      "subtitle": "UFCD UC02198 · SNQ",
+      "meta": "25h · 2.25 pontos de crédito",
+      "category": "fotografia-digital",
+      "categoryLabel": "Fotografia & Digital"
+    },
+    {
+      "id": "tl-freelancer",
+      "date": "2024 – 2026",
+      "sortYear": 2026,
+      "title": "Fotógrafa Freelancer — Fotografia de Reportagem",
+      "subtitle": "Actividade independente · Região Norte",
+      "meta": "Batizados, comunhões e casamentos · Edição Adobe Lightroom",
+      "category": "fotografia-digital",
+      "categoryLabel": "Fotografia & Digital"
+    },
+    {
+      "id": "tl-cynergia",
+      "date": "Abr 2025 – Jan 2026",
+      "sortYear": 2025,
+      "title": "Assistente de Direcção",
+      "subtitle": "Cynergia · Santo Tirso",
+      "meta": "Criação e gestão de arquivo documental estruturado",
+      "category": "experiencia",
+      "categoryLabel": "Experiência Profissional"
+    },
+    {
+      "id": "tl-uminho-set-dez",
+      "date": "Set – Dez 2025",
+      "sortYear": 2025,
+      "title": "Gestão de Stress para o Alto Rendimento · Liderar para o Alto Rendimento",
+      "subtitle": "Universidade do Minho · Braga",
+      "category": "academica",
+      "categoryLabel": "Formação Universitária"
+    },
+    {
+      "id": "tl-ingles-a2",
+      "date": "27/06/2025",
+      "sortYear": 2025,
+      "title": "Inglês A2",
+      "subtitle": "Formação Profissional (OFP)",
+      "meta": "90:00",
+      "category": "continua",
+      "categoryLabel": "Formação Contínua"
+    },
+    {
+      "id": "tl-uminho-fev-mai",
+      "date": "Fev – Mai 2025",
+      "sortYear": 2025,
+      "title": "Comunicação, Conflitos e Negociação p/ Alto Rendimento",
+      "subtitle": "Universidade do Minho · Braga",
+      "category": "academica",
+      "categoryLabel": "Formação Universitária"
+    },
+    {
+      "id": "tl-maceiras",
+      "date": "Jun 2024 – Mar 2025",
+      "sortYear": 2024,
+      "title": "Técnica de Farmácia",
+      "subtitle": "Farmácia Maceiras · Louro",
+      "meta": "Atendimento ao público e gestão de medicamentos",
+      "category": "experiencia",
+      "categoryLabel": "Experiência Profissional"
+    },
+    {
+      "id": "tl-formadores",
+      "date": "Out – Dez 2024",
+      "sortYear": 2024,
+      "title": "Formação Pedagógica Inicial de Formadores",
+      "subtitle": "School House · V. N. de Famalicão",
+      "category": "continua",
+      "categoryLabel": "Formação Contínua"
+    },
+    {
+      "id": "tl-photoshop",
+      "date": "21/11/2024",
+      "sortYear": 2024,
+      "title": "Adobe Photoshop",
+      "subtitle": "Formação Profissional (OFP)",
+      "meta": "50:00",
+      "category": "fotografia-digital",
+      "categoryLabel": "Fotografia & Digital"
+    },
+    {
+      "id": "tl-mercados",
+      "date": "27/06/2024",
+      "sortYear": 2024,
+      "title": "Mercados e Mostras Urbanos - Formação + Próxima",
+      "subtitle": "Formação Profissional (OFP)",
+      "meta": "24:00 · Comunicação de imagem e marketing digital",
+      "category": "fotografia-digital",
+      "categoryLabel": "Fotografia & Digital"
+    },
+    {
+      "id": "tl-monteiro-mamede",
+      "date": "Ago 2012 – Mai 2024",
+      "sortYear": 2024,
+      "title": "Técnica de Farmácia",
+      "subtitle": "Farmácia Monteiro Mamede, Soc. Uni. Lda · Agrela",
+      "meta": "Atendimento ao público, gestão de stocks, preparação, reembalagem e rotulagem",
+      "category": "experiencia",
+      "categoryLabel": "Experiência Profissional"
+    },
+    {
+      "id": "tl-10319",
+      "date": "09/10/2023",
+      "sortYear": 2023,
+      "title": "Liderança e coaching",
+      "subtitle": "UFCD 10319 · SNQ",
+      "meta": "25h · 2.25 pontos de crédito",
+      "category": "continua",
+      "categoryLabel": "Formação Contínua"
+    },
+    {
+      "id": "tl-10785",
+      "date": "31/07/2023",
+      "sortYear": 2023,
+      "title": "Publicidade nas redes sociais",
+      "subtitle": "UFCD 10785 · SNQ",
+      "meta": "25h · 2.25 pontos de crédito",
+      "category": "fotografia-digital",
+      "categoryLabel": "Fotografia & Digital"
+    },
+    {
+      "id": "tl-5436",
+      "date": "27/07/2023",
+      "sortYear": 2023,
+      "title": "Liderança e motivação de equipas",
+      "subtitle": "UFCD 5436 · SNQ",
+      "meta": "50h · 4.5 pontos de crédito",
+      "category": "continua",
+      "categoryLabel": "Formação Contínua"
+    },
+    {
+      "id": "tl-9208",
+      "date": "18/05/2023",
+      "sortYear": 2023,
+      "title": "Inteligência emocional",
+      "subtitle": "UFCD 9208 · SNQ",
+      "meta": "25h · 2.25 pontos de crédito",
+      "category": "continua",
+      "categoryLabel": "Formação Contínua"
+    },
+    {
+      "id": "tl-estudio-151",
+      "date": "2022",
+      "sortYear": 2022,
+      "title": "Fotografia — Curso Básico",
+      "subtitle": "Estúdio 151 · Santo Tirso",
+      "meta": "Composição, exposição, enquadramento e técnicas de luz",
+      "category": "fotografia-digital",
+      "categoryLabel": "Fotografia & Digital"
+    },
+    {
+      "id": "tl-massagens",
+      "date": "17/02/2022",
+      "sortYear": 2022,
+      "title": "Técnicas de Tratamentos Corporais e Massagens",
+      "subtitle": "Formação Profissional (OFP)",
+      "meta": "25:00",
+      "category": "continua",
+      "categoryLabel": "Formação Contínua"
+    },
+    {
+      "id": "tl-5-movimentos",
+      "date": "07/02/2022",
+      "sortYear": 2022,
+      "title": "Técnicas de Diagnóstico segundo a lei dos 5 Movimentos aplicadas à Aromaterapia Clínica",
+      "subtitle": "Formação Profissional (OFP)",
+      "meta": "10:00",
+      "category": "academica",
+      "categoryLabel": "Formação Universitária"
+    },
+    {
+      "id": "tl-0755",
+      "date": "17/05/2021",
+      "sortYear": 2021,
+      "title": "Processador de texto - funcionalidades avançadas",
+      "subtitle": "UFCD 0755 · SNQ",
+      "meta": "25h · 2.25 pontos de crédito",
+      "category": "continua",
+      "categoryLabel": "Formação Contínua"
+    },
+    {
+      "id": "tl-0754",
+      "date": "25/04/2021",
+      "sortYear": 2021,
+      "title": "Processador de texto",
+      "subtitle": "UFCD 0754 · SNQ",
+      "meta": "50h · 4.5 pontos de crédito",
+      "category": "continua",
+      "categoryLabel": "Formação Contínua"
+    },
+    {
+      "id": "tl-9216",
+      "date": "30/03/2021",
+      "sortYear": 2021,
+      "title": "Meios de comunicação digital",
+      "subtitle": "UFCD 9216 · SNQ",
+      "meta": "25h · 2.25 pontos de crédito",
+      "category": "fotografia-digital",
+      "categoryLabel": "Fotografia & Digital"
+    },
+    {
+      "id": "tl-fit-tc",
+      "date": "10/12/2020",
+      "sortYear": 2020,
+      "title": "FIT - Técnico-Científico",
+      "subtitle": "ANF · Formação Profissional",
+      "meta": "36:00",
+      "category": "continua",
+      "categoryLabel": "Formação Contínua"
+    },
+    {
+      "id": "tl-fit-tec",
+      "date": "18/11/2020",
+      "sortYear": 2020,
+      "title": "FIT - Tecnológica",
+      "subtitle": "ANF · Formação Profissional",
+      "meta": "20:00",
+      "category": "continua",
+      "categoryLabel": "Formação Contínua"
+    },
+    {
+      "id": "tl-0757",
+      "date": "12/10/2020",
+      "sortYear": 2020,
+      "title": "Folha de cálculo - funcionalidades avançadas",
+      "subtitle": "UFCD 0757 · SNQ",
+      "meta": "25h · 2.25 pontos de crédito",
+      "category": "continua",
+      "categoryLabel": "Formação Contínua"
+    },
+    {
+      "id": "tl-aromaterapia-2019",
+      "date": "Fev – Dez 2019",
+      "sortYear": 2019,
+      "title": "Aromaterapia Clínica Integrativa",
+      "subtitle": "EMAC · Porto",
+      "meta": "Aromaterapia Biológica Nível II (60h) e patologias Osteomuscular, Reprodutor/Urinário e Sistema Nervoso",
+      "category": "academica",
+      "categoryLabel": "Formação Universitária"
+    },
+    {
+      "id": "tl-naturopatia",
+      "date": "2014 – 2016",
+      "sortYear": 2016,
+      "title": "Naturopatia",
+      "subtitle": "EMAC – Saúde Integral · Porto",
+      "category": "academica",
+      "categoryLabel": "Formação Universitária"
+    },
+    {
+      "id": "tl-vilalva-tecnica",
+      "date": "Jun 2011 – Mar 2012",
+      "sortYear": 2012,
+      "title": "Técnica de Farmácia",
+      "subtitle": "Farmácia Vilalva · Santo Tirso",
+      "category": "experiencia",
+      "categoryLabel": "Experiência Profissional"
+    },
+    {
+      "id": "tl-ipo-porto",
+      "date": "Mar – Mai 2011",
+      "sortYear": 2011,
+      "title": "Estágio — Farmácia Hospitalar",
+      "subtitle": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE · Porto",
+      "meta": "Preparação e distribuição de medicamentos em contexto hospitalar oncológico",
+      "category": "experiencia",
+      "categoryLabel": "Experiência Profissional"
+    },
+    {
+      "id": "tl-vilalva-estagio",
+      "date": "Nov 2010 – Mai 2011",
+      "sortYear": 2011,
+      "title": "Estagiária de Farmácia",
+      "subtitle": "Farmácia Vilalva · Santo Tirso",
+      "category": "experiencia",
+      "categoryLabel": "Experiência Profissional"
+    },
+    {
+      "id": "tl-farmacia",
+      "date": "2007 – 2011",
+      "sortYear": 2011,
+      "title": "Licenciatura em Ciências Farmacêuticas / Farmácia",
+      "subtitle": "CESPU · Vila Nova de Famalicão",
+      "category": "academica",
+      "categoryLabel": "Formação Universitária"
+    },
+    {
+      "id": "tl-outros",
+      "date": "2007 – 2010",
+      "sortYear": 2010,
+      "title": "Outros Contextos Profissionais",
+      "subtitle": "Junta de Freguesia e CTT (2008–2010) · Bitocles Café (2010) · Pingo Doce (2007)",
+      "category": "experiencia",
+      "categoryLabel": "Experiência Profissional"
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "sectionTitle": "Da reportagem fotográfica à gestão rigorosa",
+  "experiences": [
+    {
+      "id": "fotografia-freelancer",
+      "role": "Fotógrafa Freelancer — Fotografia de Reportagem",
+      "organization": "Actividade independente",
+      "location": "Região Norte",
+      "period": "2 anos",
+      "category": "fotografia",
+      "categoryLabel": "Fotografia & Imagem",
+      "featured": true,
+      "highlights": [
+        "Reportagem fotográfica de batizados, comunhões e casamentos em contexto real e emocional",
+        "Edição e tratamento de imagem em Adobe Lightroom para entrega ao cliente",
+        "Gestão autónoma do trabalho: agendamento, captação, edição e arquivo",
+        "Sensibilidade para captar momentos únicos com atenção à luz, composição e emoção"
+      ]
+    },
+    {
+      "id": "cynergia",
+      "role": "Assistente de Direcção",
+      "organization": "Cynergia",
+      "location": "Santo Tirso",
+      "period": "Abr 2025 – Jan 2026",
+      "category": "direcao",
+      "categoryLabel": "Direção & Arquivo",
+      "featured": true,
+      "highlights": [
+        "Criação e gestão de arquivo documental estruturado",
+        "Análise e organização de grandes volumes de informação operacional",
+        "Comunicação com parceiros e representação institucional"
+      ]
+    },
+    {
+      "id": "farmacia-maceiras",
+      "role": "Técnica de Farmácia",
+      "organization": "Farmácia Maceiras",
+      "location": "Louro",
+      "period": "Jun 2024 – Mar 2025",
+      "category": "farmacia",
+      "categoryLabel": "Farmácia",
+      "featured": false,
+      "highlights": [
+        "Atendimento ao público e gestão de medicamentos",
+        "Reposição e organização rigorosa de lineares e armazém"
+      ]
+    },
+    {
+      "id": "farmacia-monteiro-mamede",
+      "role": "Técnica de Farmácia",
+      "organization": "Farmácia Monteiro Mamede, Soc. Uni. Lda",
+      "location": "Agrela",
+      "period": "Ago 2012 – Mai 2024",
+      "category": "farmacia",
+      "categoryLabel": "Farmácia",
+      "featured": true,
+      "highlights": [
+        "Rigor, método e gestão de informação crítica durante mais de 10 anos",
+        "Atendimento ao público com empatia e comunicação clara",
+        "Gestão autónoma de processos, stocks, encomendas, preparação, reembalagem e rotulagem"
+      ]
+    },
+    {
+      "id": "farmacia-vilalva-tecnica",
+      "role": "Técnica de Farmácia",
+      "organization": "Farmácia Vilalva",
+      "location": "Santo Tirso",
+      "period": "Jun 2011 – Mar 2012",
+      "category": "farmacia",
+      "categoryLabel": "Farmácia",
+      "featured": false,
+      "highlights": [
+        "Aconselhamento ao utente e gestão diária de balcão farmacêutico"
+      ]
+    },
+    {
+      "id": "ipo-porto",
+      "role": "Estágio — Farmácia Hospitalar",
+      "organization": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
+      "location": "Porto",
+      "period": "Mar – Mai 2011",
+      "category": "farmacia",
+      "categoryLabel": "Farmácia Hospitalar",
+      "featured": false,
+      "highlights": [
+        "Preparação e distribuição de medicamentos em contexto hospitalar oncológico",
+        "Cumprimento rigoroso de protocolos de segurança e controlo de substâncias"
+      ]
+    },
+    {
+      "id": "farmacia-vilalva-estagio",
+      "role": "Estagiária de Farmácia",
+      "organization": "Farmácia Vilalva",
+      "location": "Santo Tirso",
+      "period": "Nov 2010 – Mai 2011",
+      "category": "farmacia",
+      "categoryLabel": "Farmácia",
+      "featured": false,
+      "highlights": []
+    }
+  ],
+  "otherExperiences": [
+    {
+      "role": "Funcionária de escritório",
+      "organization": "Junta de Freguesia e CTT",
+      "period": "2008 – 2010"
+    },
+    {
+      "role": "Empregada de mesa",
+      "organization": "Bitocles Café",
+      "period": "2010"
+    },
+    {
+      "role": "Operadora de caixa",
+      "organization": "Pingo Doce",
+      "period": "2007"
+    }
+  ]
+}

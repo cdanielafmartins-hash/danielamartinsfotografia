@@ -1,0 +1,464 @@
+media:
+  - name: images
+    label: Imagens
+    input: public/assets
+    output: /assets
+    categories:
+      - image
+  - name: documents
+    label: Documentos PDF
+    input: public/documents
+    output: /documents
+    categories:
+      - document
+
+settings:
+  content:
+    merge: true
+
+content:
+  - name: perfil
+    label: Perfil, Sobre mim & Contactos
+    type: file
+    path: src/content/profile.json
+    format: json
+    fields:
+      - name: fullName
+        label: Nome completo
+        type: string
+        required: true
+      - name: shortName
+        label: Nome no cabeçalho
+        type: string
+        required: true
+      - name: headlineRole
+        label: Profissão / Especialidade principal
+        type: string
+        required: true
+      - name: subRole
+        label: Subtítulo profissional
+        type: string
+      - name: photoUrl
+        label: Fotografia de perfil
+        type: image
+        options:
+          media: images
+      - name: photoAlt
+        label: Texto alternativo da fotografia
+        type: string
+      - name: photoCaptionTitle
+        label: Título sobre a fotografia
+        type: string
+      - name: photoCaptionSubtitle
+        label: Legenda sobre a fotografia
+        type: string
+      - name: leadStatement
+        label: Apresentação inicial (Hero)
+        type: text
+        required: true
+      - name: aboutTitle
+        label: Título da secção Sobre mim
+        type: string
+      - name: aboutParagraphs
+        label: Parágrafos Sobre mim
+        type: text
+        list: true
+      - name: creativeInterests
+        label: Interesses Criativos
+        type: string
+        list: true
+      - name: heroHighlights
+        label: Destaques principais (4 cartões)
+        type: object
+        list: true
+        fields:
+          - name: value
+            label: Valor / Título curto
+            type: string
+            required: true
+          - name: label
+            label: Descrição
+            type: string
+            required: true
+      - name: location
+        label: Localização completa
+        type: string
+      - name: shortLocation
+        label: Localização curta (Cartão de contacto)
+        type: string
+      - name: availabilityRegion
+        label: Zona de deslocações
+        type: string
+      - name: availabilitySchedule
+        label: Disponibilidade
+        type: string
+      - name: drivingLicense
+        label: Carta de condução
+        type: string
+      - name: birthDate
+        label: Data de nascimento
+        type: string
+      - name: phone
+        label: Telemóvel (para cópia)
+        type: string
+      - name: phoneFormatted
+        label: Telemóvel formatado (ex. +351 ...)
+        type: string
+      - name: phoneHref
+        label: Link tel:
+        type: string
+      - name: email
+        label: Email
+        type: string
+        required: true
+      - name: cvPdfUrl
+        label: Ficheiro PDF do CV
+        type: file
+        options:
+          media: documents
+          extensions:
+            - pdf
+      - name: timelinePdfUrl
+        label: Ficheiro PDF do Cronograma Vertical
+        type: file
+        options:
+          media: documents
+          extensions:
+            - pdf
+      - name: contactTitle
+        label: Título da secção Contactos
+        type: string
+      - name: contactDescription
+        label: Texto da secção Contactos
+        type: text
+
+  - name: experiencia
+    label: Experiência Profissional
+    type: file
+    path: src/content/experience.json
+    format: json
+    fields:
+      - name: sectionTitle
+        label: Título da secção
+        type: string
+      - name: experiences
+        label: Experiências principais
+        type: object
+        list: true
+        fields:
+          - name: id
+            label: Identificador único
+            type: string
+            required: true
+          - name: role
+            label: Função / Cargo
+            type: string
+            required: true
+          - name: organization
+            label: Entidade / Organização
+            type: string
+            required: true
+          - name: location
+            label: Localização
+            type: string
+          - name: period
+            label: Período
+            type: string
+            required: true
+          - name: category
+            label: Categoria (filtro)
+            type: select
+            options:
+              values:
+                - value: fotografia
+                  label: Fotografia
+                - value: direcao
+                  label: Direção & Arquivo
+                - value: farmacia
+                  label: Farmácia
+            required: true
+          - name: categoryLabel
+            label: Etiqueta da área
+            type: string
+          - name: featured
+            label: Destacar
+            type: boolean
+          - name: highlights
+            label: Pontos-chave / Responsabilidades
+            type: string
+            list: true
+      - name: otherExperiences
+        label: Outros contextos profissionais (2007–2010)
+        type: object
+        list: true
+        fields:
+          - name: role
+            label: Função
+            type: string
+            required: true
+          - name: organization
+            label: Organização
+            type: string
+            required: true
+          - name: period
+            label: Período
+            type: string
+            required: true
+
+  - name: formacao
+    label: Formação & Passaporte Qualifica
+    type: file
+    path: src/content/education.json
+    format: json
+    fields:
+      - name: sectionTitle
+        label: Título da secção
+        type: string
+      - name: sectionDescription
+        label: Descrição da secção
+        type: text
+      - name: universityFormations
+        label: Formação Universitária e Académica
+        type: object
+        list: true
+        fields:
+          - name: id
+            label: Identificador
+            type: string
+            required: true
+          - name: title
+            label: Curso / Formação
+            type: string
+            required: true
+          - name: institution
+            label: Instituição
+            type: string
+            required: true
+          - name: location
+            label: Localização
+            type: string
+          - name: period
+            label: Período
+            type: string
+            required: true
+          - name: categoryLabel
+            label: Tipo de formação
+            type: string
+          - name: summary
+            label: Resumo
+            type: text
+          - name: courses
+            label: Cursos incluídos (ex. UMinho)
+            type: object
+            list: true
+            fields:
+              - name: title
+                label: Nome do curso
+                type: string
+                required: true
+              - name: period
+                label: Período
+                type: string
+                required: true
+          - name: subModules
+            label: Módulos certificados (ex. Aromaterapia)
+            type: object
+            list: true
+            fields:
+              - name: title
+                label: Nome do módulo
+                type: string
+                required: true
+              - name: duration
+                label: Duração
+                type: string
+                required: true
+              - name: date
+                label: Data de certificação
+                type: string
+                required: true
+              - name: objective
+                label: Objetivo
+                type: text
+      - name: certifications
+        label: Certificações (Fotografia, Digital, SNQ / OFP)
+        type: object
+        list: true
+        fields:
+          - name: id
+            label: Identificador
+            type: string
+            required: true
+          - name: code
+            label: Código UFCD (opcional)
+            type: string
+          - name: title
+            label: Designação da formação
+            type: string
+            required: true
+          - name: entity
+            label: Entidade / Sistema
+            type: string
+            required: true
+          - name: duration
+            label: Duração
+            type: string
+            required: true
+          - name: credits
+            label: Pontos de crédito (opcional)
+            type: string
+          - name: date
+            label: Data
+            type: string
+            required: true
+          - name: category
+            label: Categoria (filtro)
+            type: select
+            options:
+              values:
+                - value: fotografia-digital
+                  label: Fotografia & Digital
+                - value: comunicacao-lideranca
+                  label: Comunicação, Liderança & Línguas
+                - value: pedagogia-produtividade
+                  label: Pedagogia, Produtividade & Saúde
+            required: true
+          - name: categoryLabel
+            label: Etiqueta da área
+            type: string
+          - name: featured
+            label: Cartão destacado
+            type: boolean
+          - name: objective
+            label: Objetivos (opcional)
+            type: text
+      - name: timeline
+        label: Cronograma Vertical (2007–2026)
+        type: object
+        list: true
+        fields:
+          - name: id
+            label: Identificador
+            type: string
+            required: true
+          - name: date
+            label: Data / Período
+            type: string
+            required: true
+          - name: sortYear
+            label: Ano (ordenação)
+            type: number
+          - name: title
+            label: Título
+            type: string
+            required: true
+          - name: subtitle
+            label: Subtítulo / Entidade
+            type: string
+            required: true
+          - name: meta
+            label: Detalhes adicionais
+            type: string
+          - name: category
+            label: Categoria (filtro)
+            type: select
+            options:
+              values:
+                - value: fotografia-digital
+                  label: Fotografia & Digital
+                - value: academica
+                  label: Formação Universitária
+                - value: experiencia
+                  label: Experiência Profissional
+                - value: continua
+                  label: Formação Contínua
+            required: true
+          - name: categoryLabel
+            label: Etiqueta da categoria
+            type: string
+
+  - name: competencias
+    label: Competências & Perfil Pessoal
+    type: file
+    path: src/content/skills.json
+    format: json
+    fields:
+      - name: sectionTitle
+        label: Título da secção
+        type: string
+      - name: photographySkills
+        label: Competências Técnicas
+        type: string
+        list: true
+      - name: personalProfile
+        label: Perfil Pessoal
+        type: string
+        list: true
+      - name: transferableTitle
+        label: Título das competências transferíveis
+        type: string
+      - name: transferableDescription
+        label: Descrição das competências transferíveis
+        type: text
+      - name: transferableSkills
+        label: Pilares de competências transferíveis
+        type: object
+        list: true
+        fields:
+          - name: title
+            label: Título
+            type: string
+            required: true
+          - name: description
+            label: Descrição
+            type: text
+            required: true
+
+  - name: projetos
+    label: Projetos & Portefólio
+    type: file
+    path: src/content/projects.json
+    format: json
+    fields:
+      - name: sectionTitle
+        label: Título da secção
+        type: string
+      - name: sectionDescription
+        label: Descrição da secção
+        type: text
+      - name: items
+        label: Projetos / Reportagens
+        type: object
+        list: true
+        fields:
+          - name: id
+            label: Identificador único
+            type: string
+            required: true
+          - name: title
+            label: Título do projeto
+            type: string
+            required: true
+          - name: category
+            label: Categoria (ex. Casamento, Batizado, Reportagem)
+            type: string
+          - name: date
+            label: Data / Ano
+            type: string
+          - name: location
+            label: Local
+            type: string
+          - name: description
+            label: Descrição
+            type: text
+          - name: coverImage
+            label: Fotografia de capa
+            type: image
+            options:
+              media: images
+          - name: gallery
+            label: Galeria de fotografias
+            type: image
+            list: true
+            options:
+              media: images
